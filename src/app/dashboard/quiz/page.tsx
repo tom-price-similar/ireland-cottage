@@ -69,7 +69,7 @@ async function AllFlaggedItems() {
   const supabase = await createClient();
   const { data: responses } = await supabase
     .from("quiz_responses")
-    .select("*, profiles(display_name), rooms(name)")
+    .select("*, profiles:submitted_by(display_name), rooms(name)")
     .order("created_at", { ascending: false });
 
   if (!responses || responses.length === 0) return null;

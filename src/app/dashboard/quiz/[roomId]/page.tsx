@@ -31,7 +31,7 @@ export default async function RoomQuizPage({
 
   const { data: responses } = await supabase
     .from("quiz_responses")
-    .select("*, profiles(display_name)")
+    .select("*, profiles:submitted_by(display_name)")
     .eq("room_id", roomId)
     .order("created_at", { ascending: false });
 

@@ -20,14 +20,14 @@ export default async function DashboardPage() {
   ] = await Promise.all([
     supabase
       .from("checklist_completions")
-      .select("*, profiles(display_name)")
+      .select("*, profiles:completed_by(display_name)")
       .eq("type", "check_in")
       .order("completed_at", { ascending: false })
       .limit(1)
       .single(),
     supabase
       .from("checklist_completions")
-      .select("*, profiles(display_name)")
+      .select("*, profiles:completed_by(display_name)")
       .eq("type", "check_out")
       .order("completed_at", { ascending: false })
       .limit(1)

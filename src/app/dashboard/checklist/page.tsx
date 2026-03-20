@@ -15,7 +15,7 @@ export default async function ChecklistPage() {
 
   const { data: recentCompletions } = await supabase
     .from("checklist_completions")
-    .select("*, profiles(display_name)")
+    .select("*, profiles:completed_by(display_name)")
     .order("completed_at", { ascending: false })
     .limit(5);
 

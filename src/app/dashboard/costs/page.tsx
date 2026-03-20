@@ -15,7 +15,7 @@ export default async function CostsPage() {
 
   const { data: costs } = await supabase
     .from("costs")
-    .select("*, profiles(display_name)")
+    .select("*, profiles:added_by(display_name)")
     .order("date_spent", { ascending: false });
 
   const { data: profiles } = await supabase

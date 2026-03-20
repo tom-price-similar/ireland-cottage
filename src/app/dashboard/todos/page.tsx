@@ -13,7 +13,7 @@ export default async function TodosPage() {
 
   const { data: todos } = await supabase
     .from("todos")
-    .select("*, profiles(display_name), rooms(name)")
+    .select("*, profiles:added_by(display_name), rooms(name)")
     .order("created_at", { ascending: false });
 
   const { data: profiles } = await supabase
