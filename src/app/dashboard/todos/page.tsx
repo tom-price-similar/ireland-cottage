@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import { createClient } from "@/lib/supabase/server";
 import { AddTodoForm } from "@/components/dashboard/add-todo-form";
 import { TodoList } from "@/components/dashboard/todo-list";

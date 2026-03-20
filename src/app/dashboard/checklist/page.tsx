@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import { createClient } from "@/lib/supabase/server";
 import { ChecklistFlow } from "@/components/dashboard/checklist-flow";
 import { Card } from "@/components/ui/card";
