@@ -55,13 +55,13 @@ export default async function RoomQuizPage({
 
       {/* Photo gallery */}
       {photos && photos.length > 0 ? (
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+        <div className={`grid gap-3 ${(photos as RoomPhoto[]).length === 1 ? "grid-cols-1" : "grid-cols-2 sm:grid-cols-3"}`}>
           {(photos as RoomPhoto[]).map((photo) => (
             <div key={photo.id} className="relative group">
               <img
                 src={photo.image_url}
                 alt={photo.caption || (room as Room).name}
-                className="w-full h-32 object-cover rounded-lg border border-gray-200"
+                className={`w-full object-cover rounded-lg border border-gray-200 ${(photos as RoomPhoto[]).length === 1 ? "max-h-96" : "h-32"}`}
               />
               {photo.caption && (
                 <p className="text-xs text-gray-500 mt-1">{photo.caption}</p>
