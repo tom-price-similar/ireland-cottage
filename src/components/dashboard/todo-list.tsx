@@ -163,7 +163,7 @@ export function TodoList({
                             {todo.priority}
                           </Badge>
                           {todo.source === "quiz" && (
-                            <Badge variant="blue">from quiz</Badge>
+                            <Badge variant="blue">from assessment</Badge>
                           )}
                         </div>
                         {todo.description && (

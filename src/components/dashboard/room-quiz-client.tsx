@@ -38,7 +38,7 @@ export function RoomQuizClient({ roomId }: { roomId: string }) {
     } = await supabase.auth.getUser();
     if (!user) return;
 
-    // Create the quiz response
+    // Create the assessment response
     const { data: quizResponse, error: quizError } = await supabase
       .from("quiz_responses")
       .insert({
@@ -59,7 +59,7 @@ export function RoomQuizClient({ roomId }: { roomId: string }) {
       return;
     }
 
-    // Auto-create a todo from this quiz response
+    // Auto-create a todo from this assessment response
     const { data: todo, error: todoError } = await supabase
       .from("todos")
       .insert({
@@ -79,7 +79,7 @@ export function RoomQuizClient({ roomId }: { roomId: string }) {
       .select()
       .single();
 
-    // Link the todo back to the quiz response
+    // Link the todo back to the assessment response
     if (todo && !todoError) {
       await supabase
         .from("quiz_responses")

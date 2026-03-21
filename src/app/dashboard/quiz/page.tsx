@@ -29,7 +29,7 @@ export default async function QuizPage() {
   return (
     <div className="space-y-6">
       <div className="flex items-center justify-between">
-        <h1 className="text-xl font-bold text-gray-900">Room Quiz</h1>
+        <h1 className="text-xl font-bold text-gray-900">Room Assessment</h1>
         <Badge variant="default">{totalFlagged} items flagged</Badge>
       </div>
 

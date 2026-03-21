@@ -143,9 +143,9 @@ export default async function DashboardPage() {
           </div>
         </Card>
 
-        {/* Room quiz */}
+        {/* Room assessment */}
         <Card>
-          <CardHeader title="Room Quiz" href="/dashboard/quiz" />
+          <CardHeader title="Room Assessment" href="/dashboard/quiz" />
           <p className="text-sm text-gray-600">
             <span className="font-medium text-gray-900">{roomCount}</span>{" "}
             rooms,{" "}
@@ -156,7 +156,7 @@ export default async function DashboardPage() {
             href="/dashboard/quiz"
             className="mt-3 inline-block text-sm font-medium text-cottage-green hover:text-cottage-green-dark transition-colors"
           >
-            Start quiz
+            Start assessment
           </Link>
         </Card>
       </div>

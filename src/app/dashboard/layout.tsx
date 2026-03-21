@@ -7,7 +7,7 @@ const navItems = [
   { href: "/dashboard/checklist", label: "Check-in/out" },
   { href: "/dashboard/costs", label: "Costs" },
   { href: "/dashboard/todos", label: "Todos" },
-  { href: "/dashboard/quiz", label: "Room Quiz" },
+  { href: "/dashboard/quiz", label: "Room Assessment" },
 ];
 
 export default async function DashboardLayout({
